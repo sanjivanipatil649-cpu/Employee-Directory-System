@@ -1,0 +1,55 @@
+.button{
+  background: rgb(99, 132, 232);
+  color: rgb(103, 72, 203);
+  padding: 5px 10px;
+  border-radius: 20px;
+  gap: 10px;
+  transition:all 0.3s ease;
+  box-sizing: border-box;
+  cursor:pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin:3px auto;
+
+
+
+}
+.button:hover{
+  border-color: blue;
+  box-shadow: 0 0 12px rgb(111, 111, 220);
+  transform: translateY(-5px);
+}
+.employee-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin:3px auto;
+}
+
+.employee-count {
+  text-align: center;
+  background: #0d6efd;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  min-width: 180px;
+  margin:3px auto;
+
+}
+
+.employee-count h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.employee-count h1 {
+  margin-top: 10px;
+  font-size: 36px;
+}
+

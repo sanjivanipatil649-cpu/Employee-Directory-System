@@ -1,0 +1,128 @@
+/* =========================
+   Reset
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Body
+========================= */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6f6f70, #bbb4c2);
+}
+
+/* =========================
+   Register Container
+========================= */
+.register-container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* =========================
+   Register Card
+========================= */
+.register-card {
+  width: 100%;
+  max-width: 430px;
+
+  background: #ffffff;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Heading
+========================= */
+.register-card h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+.register-card input {
+  width: 100%;
+  padding: 14px 16px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-size: 16px;
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.register-card input:focus {
+  border-color: #4361ee;
+  box-shadow: 0 0 6px rgba(67, 97, 238, 0.3);
+}
+
+
+.register-card button {
+  width: 100%;
+  padding: 14px;
+
+  background: #4361ee;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-card button:hover {
+  background: #304fd4;
+}
+
+
+.login-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.login-link a {
+  color: #4361ee;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

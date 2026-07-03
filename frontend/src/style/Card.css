@@ -1,0 +1,65 @@
+
+.container {
+  display: grid;
+  place-items: center; /* Centers both horizontally and vertically */
+  min-height: 100vh;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+ 
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white; 
+  margin-right: auto;
+  transition:all 0.3s ease;
+  margin-left: auto;
+  margin-bottom:auto;
+  text-align: center;
+}
+.card:hover{
+  border-color: rgb(91, 91, 118);
+  box-shadow: 0 0 12px blue;
+  transform: translateY(-5px);  
+}
+
+.badge {
+  background:rgb(84, 92, 249)  ;
+  color: rgb(246, 246, 247);
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+
+.card.active {
+  border-color: green;
+  box-shadow: 0 0 10px green;
+}
+button {
+  background: rgb(54, 102, 245);
+  color: white !important;
+  border: none;
+  padding: 12px 20px;
+  margin: 15px;          /* Gap between buttons */
+  border-radius: 20px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  gap: 8px; /* Space between icon and text */
+}
+
+button:hover {
+  background: rgb(106, 136, 235);
+  box-shadow: 0 0 12px rgb(82, 82, 227);
+  transform: translateY(-5px);
+  color: rgb(255, 255, 255);
+}
